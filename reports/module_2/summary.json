@@ -1,0 +1,9 @@
+{
+  "total_reviews": 100000,
+  "short_reviews": 8757,
+  "mismatch_reviews": 16253,
+  "exact_duplicates": 14037,
+  "near_duplicates": 23291,
+  "high_qc_score": 18152,
+  "timestamp": "2025-12-30T16:15:01.833120"
+}

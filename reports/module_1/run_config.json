@@ -1,0 +1,8 @@
+{
+  "input_path": "data/processed/reviews_dedup.parquet",
+  "num_classes": 5,
+  "max_features": 10000,
+  "seed": 42,
+  "sample_size": 50000,
+  "timestamp": "2025-12-30T16:13:15.725089"
+}
